@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - ShopHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html" class="logo">ShopHub</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+            <div class="navbar-icons">
+                <input type="text" placeholder="Search products..." class="search-box">
+                <a href="cart.html" class="cart-icon">🛒 Cart (0)</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="products-page">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <h3>Filters</h3>
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <label><input type="checkbox"> Electronics</label>
+                    <label><input type="checkbox"> Accessories</label>
+                    <label><input type="checkbox"> Audio</label>
+                    <label><input type="checkbox"> Wearables</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <label><input type="checkbox"> Under $50</label>
+                    <label><input type="checkbox"> $50 - $100</label>
+                    <label><input type="checkbox"> $100 - $200</label>
+                    <label><input type="checkbox"> $200+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Rating</h4>
+                    <label><input type="checkbox"> 5 Stars</label>
+                    <label><input type="checkbox"> 4+ Stars</label>
+                    <label><input type="checkbox"> 3+ Stars</label>
+                </div>
+            </aside>
+
+            <!-- Products Display -->
+            <section class="products-section">
+                <div class="products-header">
+                    <h2>All Products</h2>
+                    <select class="sort-dropdown">
+                        <option>Sort by: Relevance</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest</option>
+                        <option>Top Rated</option>
+                    </select>
+                </div>
+
+                <div class="products-grid-large">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="E:\website project\web design\pro laptop.jpg" alt="Laptop">
+                        </div>
+                        <h3>Laptop Pro 15</h3>
+                        <p class="price">$999.99</p>
+                        <p class="rating">⭐⭐⭐⭐⭐ (428 reviews)</p>
+                        <p class="description">Powerful laptop for work and gaming</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="E:\website project\web design\pro mous.jpg" alt="Mouse">
+                        </div>
+                        <h3>Wireless Mouse</h3>
+                        <p class="price">$29.99</p>
+                        <p class="rating">⭐⭐⭐⭐ (195 reviews)</p>
+                        <p class="description">Ergonomic wireless mouse with precision</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="E:\website project\web design\pro keybord.jpg" alt="Keyboard">
+                        </div>
+                        <h3>Mechanical Keyboard</h3>
+                        <p class="price">$149.99</p>
+                        <p class="rating">⭐⭐⭐⭐⭐ (382 reviews)</p>
+                        <p class="description">RGB backlit mechanical keyboard</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="E:\website project\web design\pro monitor.avif" alt="Monitor">
+                        </div>
+                        <h3>4K Monitor 27"</h3>
+                        <p class="price">$399.99</p>
+                        <p class="rating">⭐⭐⭐⭐⭐ (267 reviews)</p>
+                        <p class="description">4K Ultra HD monitor for professionals</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="E:\website project\web design\pro webcam.jpg" alt="Webcam">
+                        </div>
+                        <h3>HD Webcam</h3>
+                        <p class="price">$89.99</p>
+                        <p class="rating">⭐⭐⭐⭐ (156 reviews)</p>
+                        <p class="description">1080p HD webcam for video calls</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="E:\website project\web design\pro micropho.jpg" alt="Microphone">
+                        </div>
+                        <h3>USB Microphone</h3>
+                        <p class="price">$79.99</p>
+                        <p class="rating">⭐⭐⭐⭐⭐ (289 reviews)</p>
+                        <p class="description">Professional USB microphone for streaming</p>
+                        <button class="btn btn-secondary">Add to Cart</a></button>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="E:\website project\web design\pro headset.jpg" alt="Headset">
+                        </div>
+                        <h3>Gaming Headset</h3>
+                        <p class="price">$119.99</p>
+                        <p class="rating">⭐⭐⭐⭐⭐ (344 reviews)</p>
+                        <p class="description">Surround sound gaming headset</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="E:\website project\web design\pro table.jpg" alt="Desk Stand">
+                        </div>
+                        <h3>Monitor Stand</h3>
+                        <p class="price">$39.99</p>
+                        <p class="rating">⭐⭐⭐⭐ (123 reviews)</p>
+                        <p class="description">Adjustable monitor stand with storage</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>ShopHub is your trusted online marketplace for quality products at great prices.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="face.html">Facebook</a>
+                        <a href="twitter.html">Twitter</a>
+                        <a href="inst.html">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

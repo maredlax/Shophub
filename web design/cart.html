@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - ShopHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html" class="logo">ShopHub</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html" class="active">Cart</a></li>
+            </ul>
+            <div class="navbar-icons">
+                <input type="text" placeholder="Search products..." class="search-box">
+                <a href="cart.html" class="cart-icon">🛒 Cart (3)</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Content -->
+    <div class="container">
+        <div class="cart-page">
+            <h2>Shopping Cart</h2>
+            
+            <div class="cart-content">
+                <!-- Cart Items -->
+                <section class="cart-items">
+                    <table class="cart-table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Total</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="cart-item">
+                                <td class="product-info">
+                                    <img src="E:\website project\web design\headphone.jpg" alt="Product">
+                                    <div>
+                                        <h4>Wireless Headphones</h4>
+                                        <p>SKU: WH-1234</p>
+                                    </div>
+                                </td>
+                                <td class="price">$49.99</td>
+                                <td class="quantity">
+                                    <input type="number" min="1" value="1" class="qty-input">
+                                </td>
+                                <td class="total">$49.99</td>
+                                <td class="action">
+                                    <button class="btn-remove">Remove</button>
+                                </td>
+                            </tr>
+
+                            <tr class="cart-item">
+                                <td class="product-info">
+                                    <img src="E:\website project\web design\smart.jpg" alt="Product">
+                                    <div>
+                                        <h4>Smart Watch</h4>
+                                        <p>SKU: SW-5678</p>
+                                    </div>
+                                </td>
+                                <td class="price">$199.99</td>
+                                <td class="quantity">
+                                    <input type="number" min="1" value="1" class="qty-input">
+                                </td>
+                                <td class="total">$199.99</td>
+                                <td class="action">
+                                    <button class="btn-remove">Remove</button>
+                                </td>
+                            </tr>
+
+                            <tr class="cart-item">
+                                <td class="product-info">
+                                    <img src="E:\website project\web design\usb cable.jpg" alt="Product">
+                                    <div>
+                                        <h4>USB-C Cable</h4>
+                                        <p>SKU: UC-9012</p>
+                                    </div>
+                                </td>
+                                <td class="price">$9.99</td>
+                                <td class="quantity">
+                                    <input type="number" min="1" value="2" class="qty-input">
+                                </td>
+                                <td class="total">$19.98</td>
+                                <td class="action">
+                                    <button class="btn-remove">Remove</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- Order Summary -->
+                <aside class="order-summary">
+                    <div class="summary-box">
+                        <h3>Order Summary</h3>
+                        
+                        <div class="summary-item">
+                            <span>Subtotal:</span>
+                            <span>$269.96</span>
+                        </div>
+
+                        <div class="summary-item">
+                            <span>Shipping:</span>
+                            <span>$10.00</span>
+                        </div>
+
+                        <div class="summary-item">
+                            <span>Tax:</span>
+                            <span>$22.40</span>
+                        </div>
+
+                        <div class="promo-code">
+                            <input type="text" placeholder="Enter promo code">
+                            <button class="btn btn-secondary">Apply</button>
+                        </div>
+
+                        <div class="summary-item total-item">
+                            <span>Total:</span>
+                            <span class="total-price">$302.36</span>
+                        </div>
+
+                        <button class="btn btn-primary btn-checkout"> <a href="index.html" >Proceed to Checkout</a></button>
+                        <a href="products.html" class="btn btn-secondary btn-continue">Continue Shopping</a>
+                    </div>
+
+                    <!-- Shipping Info -->
+                    <div class="info-box">
+                        <h4>🚚 Free Shipping</h4>
+                        <p>On orders over $50</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4>✅ Secure Checkout</h4>
+                        <p>Your payment is secure</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4>↩️ Easy Returns</h4>
+                        <p>30-day return policy</p>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>ShopHub is your trusted online marketplace for quality products at great prices.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="face.html">Facebook</a>
+                        <a href="twitter.html">Twitter</a>
+                        <a href="instr.html">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
